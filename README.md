@@ -16,7 +16,7 @@ Please refer to my Logic Gates Basics Repository [HERE](https://github.com/jsxsk
 
 ### 2. Base Shapes + o
 1. NOT
-   - [Automatic Light Detector]()
+   - [Automatic Light Detector](https://github.com/jsxskxxr-pixel/Implementing-Logic-Gates-into-Circuits-and-Hardware/tree/main/Automatic-Light-Detector)
 3. NAND
 4. NOR
 
