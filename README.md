@@ -2,7 +2,7 @@
 Learning How To Implement Logic Gates In Real-World Situations. Including : Wokwi Circuit Simulation, Hardware Experimental Simulation And Their Explanations
 
 ## 1. Requisites
-Please refer to my Logic Gates Basics Repository [HERE]() if you lack the knowledge on each Logic Gate. It includes everything from what each one does to tips on understanding and memorisation. Be sure to check it out even if you do not require it as it is quite in-depth and will help me lots!
+Please refer to my Logic Gates Basics Repository [HERE](https://github.com/jsxskxxr-pixel/Logic-Gates-Basics) if you lack the knowledge on each Logic Gate. It includes everything from what each one does to tips on understanding and memorisation. Be sure to check it out even if you do not require it as it is quite in-depth and will help me lots!
 
 ## 2. Projects Index
 
